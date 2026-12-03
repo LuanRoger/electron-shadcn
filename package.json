@@ -40,7 +40,7 @@
     "clsx": "^2.1.1",
     "cn": "^0.5.2",
     "electron-squirrel-startup": "^1.0.1",
-    "i18next": "^27.1.5",
+    "i18next": "^27.2.9",
     "lucide-react": "^1.75.0",
     "radix-ui": "^1.8.1",
     "react": "^19.3.1",
