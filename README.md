@@ -108,6 +108,13 @@ Check out the full documentation [here](https://docs.luanroger.dev/electron-shad
 
 > Does you've used this template in your project? Add it here and open a PR.
 
+## AI Policy
+*ZER0*: AI can't read or write to your work.
+
+<img src="https://0rwx.com/static/AI-0-dark.png" width="64" />
+
+[See more](https://0rwx.com/static/AI-0-dark.svg)
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/LuanRoger/electron-shadcn/blob/main/LICENSE) file for details.
