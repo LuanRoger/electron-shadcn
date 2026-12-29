@@ -97,7 +97,7 @@ The auto update is implemented using [update-electron-app](https://github.com/el
 
 ## Documentation
 
-Check out the full documentation [here](https://docs.luanroger.dev/electron-shadcn).
+Check out the full documentation [here](https://docs.luanroger.dev/electron-shadcn/docs/overview).
 
 ## Used by
 
