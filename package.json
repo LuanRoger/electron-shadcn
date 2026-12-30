@@ -53,7 +53,7 @@
   },
   "devDependencies": {
     "@babel/core": "^8.1.9",
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@electron-forge/cli": "^8.1.2",
     "@electron-forge/maker-deb": "^8.1.2",
     "@electron-forge/maker-rpm": "^8.1.2",
